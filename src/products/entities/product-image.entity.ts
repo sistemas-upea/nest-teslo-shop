@@ -13,4 +13,3 @@ export class ProductImage {
   })
   product: Product;
 }
-e
