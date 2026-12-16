@@ -59,7 +59,7 @@ export class AuthService {
     const { password, email } = loginUserDto;
     const user = await this.userRepository.findOne({
       where: { email },
-      select: { email: true, id: true, fullName: true, roles: true  },
+      select: { email: true, password: true, id: true, fullName: true, roles: true, isActive: true }
     });
     if (!user) throw new UnauthorizedException('Invalid credentials(email)');
 
